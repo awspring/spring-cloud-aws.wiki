@@ -1,4 +1,4 @@
-# Spring Cloud AWS 2.3 Release Notes
+# Spring Cloud AWS 2.3 RC2 Release Notes
 
 Spring Cloud AWS 2.3 is compatible with Spring Boot 2.4 and Spring Cloud 2020.0. It's a first release in the new community driven organisation `awspring` - which means that module group ids and package names have changed from `org.springframework.cloud.aws` to `io.awspring.cloud`.
 
