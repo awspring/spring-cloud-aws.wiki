@@ -95,6 +95,7 @@ Spring Cloud AWS comes with basic support for AWS Cognito, simplifying configuri
 6. Added support for primitives and no specific data type in SQS message attributes. #221 #374
 7. Added support for resolving `SqsMessageHeaders` in `SqsListener`. Added `ApproximateFirstReceiveTimestamp`, `ApproximateReceiveCount` and `SentTimestamp` headers [#296](https://github.com/spring-cloud/spring-cloud-aws/issues/296)
 8. SQS listeners by default instead of creating custom `ObjectMapper` instance, use one present in the application context #533, #522, #540
+9. Add support for SQS FIFO queues [#40](https://github.com/awspring/spring-cloud-aws/pull/40)
 
 ## S3
 
@@ -102,7 +103,8 @@ Spring Cloud AWS comes with basic support for AWS Cognito, simplifying configuri
 
 ## SNS
 
-`@NotificationMessageMapping` handles properly special characters [#645](https://github.com/spring-cloud/spring-cloud-aws/issues/645)
+1. `@NotificationMessageMapping` handles properly special characters [#645](https://github.com/spring-cloud/spring-cloud-aws/issues/645)
+2. Support String Array SNS messageAttributeDataType [#368](https://github.com/spring-cloud/spring-cloud-aws/issues/368)
 
 ## RDS
 
