@@ -20,7 +20,7 @@ In order to speed up startup times applications that do not use EC2 instance dat
 
 ### AWS SDK Version Upgrade 
 
-AWS SDK has been upgraded to 1.11.907
+AWS SDK has been upgraded to 1.11.951
 
 ### Configurable endpoint for each integration
 
